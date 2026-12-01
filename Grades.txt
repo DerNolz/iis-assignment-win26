@@ -3,3 +3,9 @@ Assignment 1: 3.25/3.5
 - Contact depth is not a controllable parameter. Its physics should be simulated in the SDT
 - No explicit difference between extero, intero, proprioception
 - Part1.4 T1-5 not clear enough (explain-why?), predict -what happens if?, design - How to?, check? which evidence attests a result?
+
+Assignment 2: 2/3
+
+- No model of kitchen found!
+- Fixed base cannot support kitchen model!
+- Mug is a too strong inference at that level of the action designator!
